@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "254343081173",
+    "project_id": "college-romance",
+    "storage_bucket": "college-romance.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254343081173:android:c50f0347eb696d79f6c65c",
+        "android_client_info": {
+          "package_name": "com.example.collegeromance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjWvcGieYNCHwXyVdIzDK9sAoHKNQknX8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

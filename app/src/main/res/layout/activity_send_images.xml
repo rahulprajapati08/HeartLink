@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    tools:context=".SendImages">
+
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Click On Add Button To Select Images"
+        android:layout_centerInParent="true"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="#F25D9C"
+        android:fontFamily="@font/poppins_regular"
+        android:id="@+id/select_info"/>
+
+    <RelativeLayout
+        android:id="@+id/bottom_layout"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_alignParentBottom="true"
+        android:padding="8dp"
+        android:backgroundTint="#F25D9C"
+        android:layout_margin="5dp"
+        android:background="@drawable/edit_text_rounded_corner">
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/send"
+            android:layout_alignParentEnd="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:layout_centerHorizontal="true"
+            app:tint="@color/white"
+            android:layout_marginTop="15dp"
+            android:layout_marginRight="10dp"
+            android:id="@+id/sendImagesButton"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Swipe To See Next Image"
+            android:layout_centerHorizontal="true"
+            android:textColor="@color/white"
+            android:textSize="12dp"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginTop="15dp"
+            android:id="@+id/swipe_text"/>
+
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/back_btn"
+            android:layout_toRightOf="@+id/swipe_text"
+            android:layout_centerHorizontal="true"
+            android:scaleX="-1"
+            android:layout_marginTop="15dp"
+            android:layout_marginLeft="5dp"
+            app:tint="@color/white"
+            android:id="@+id/swipe_img"/>
+
+
+
+
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/plus"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:id="@+id/selectImagesButton"/>
+    </RelativeLayout>
+
+
+
+</RelativeLayout>

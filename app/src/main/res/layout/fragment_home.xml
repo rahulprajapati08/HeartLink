@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".HomeFragment">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No More User For You"
+        android:layout_marginTop="350dp"
+        android:fontFamily="@font/poppins_regular"
+        android:textSize="25dp"
+        android:textColor="#F25D9C"
+        android:textStyle="bold"
+        android:visibility="gone"
+        android:layout_marginStart="55dp"
+        android:id="@+id/empty_match"/>
+    <!-- TODO: Update blank fragment layout -->
+    <com.lorentzos.flingswipe.SwipeFlingAdapterView
+        android:id="@+id/frame"
+        android:background="@android:color/white"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:rotation_degrees="15.5"
+        tools:context=".MyActivity"/>
+
+
+
+
+
+</FrameLayout>
